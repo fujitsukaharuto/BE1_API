@@ -1,0 +1,111 @@
+{
+    "Para_autoUVMax": [
+        6.0,
+        0.0
+    ],
+    "Para_autoUVMin": [
+        6.0,
+        0.0
+    ],
+    "Para_colorMax": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+    ],
+    "Para_colorMin": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+    ],
+    "Para_speedx": [
+        -2.3999998569488525,
+        2.3999998569488525
+    ],
+    "Para_speedy": [
+        13.800000190734863,
+        27.0
+    ],
+    "Para_speedz": [
+        -2.3999998569488525,
+        2.3999998569488525
+    ],
+    "Para_transx": [
+        0.0,
+        0.0
+    ],
+    "Para_transy": [
+        0.0,
+        0.0
+    ],
+    "Para_transz": [
+        0.0,
+        0.0
+    ],
+    "accele": [
+        0.0,
+        -0.29999998211860657,
+        0.0
+    ],
+    "addRandomMax": [
+        0.0,
+        0.0
+    ],
+    "addRandomMin": [
+        0.0,
+        0.0
+    ],
+    "autoUVSpeed": [
+        0.10000000149011612,
+        0.0
+    ],
+    "colorType": 0,
+    "count": 12,
+    "emitMaxSize": [
+        0.20000000298023224,
+        0.75,
+        0.20000000298023224
+    ],
+    "emitMinSize": [
+        -0.20000000298023224,
+        0.20000000298023224,
+        -0.20000000298023224
+    ],
+    "endSize": [
+        0.30000001192092896,
+        0.8999999761581421
+    ],
+    "frequencyTime": 1.3333333730697632,
+    "grainPattern": 2,
+    "grainType": 1,
+    "isAddRandomSize": false,
+    "isAutoUVMove": false,
+    "isBillBoard": true,
+    "isContinuouslyR_": false,
+    "isDistanceComplement": false,
+    "isZandX": false,
+    "lifeTime": 0.8333333134651184,
+    "position": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "returnPower": 3.8999998569488525,
+    "rotate": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "rotateType": 1,
+    "speed": [
+        -0.08385951071977615,
+        3.4839813709259033,
+        0.5531319379806519
+    ],
+    "speedType": 1,
+    "startSize": [
+        0.75,
+        1.5
+    ]
+}

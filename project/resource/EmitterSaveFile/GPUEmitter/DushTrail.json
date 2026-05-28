@@ -1,0 +1,38 @@
+{
+    "baseVelocity": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "colorMax": [
+        0.0,
+        1.0,
+        1.0
+    ],
+    "colorMin": [
+        0.0,
+        0.0,
+        1.0
+    ],
+    "emitCount": 20,
+    "emitterScale": 0.10999999940395355,
+    "emitterShape": 3,
+    "frequency": 0.016,
+    "isDistance": 1,
+    "isTrailEmit": 0,
+    "lifeTime": 1.25,
+    "moveType": 2,
+    "particleScale": [
+        12.0,
+        12.0,
+        0.10000000149011612
+    ],
+    "translate": [
+        -102.6944808959961,
+        3.0,
+        15.195069313049316
+    ],
+    "velRandMax": 1.2,
+    "velRandMin": 1.8,
+    "velType": 0
+}
